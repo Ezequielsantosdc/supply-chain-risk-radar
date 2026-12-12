@@ -1,0 +1,11 @@
+shipment_id,origin,destination,status,promised_date,delivery_date,distance_km,delay_days,temperature_excursion
+SHP-001,Campinas-SP,Curitiba-PR,in_transit,2026-12-15,,410,0,False
+SHP-002,Santos-SP,Recife-PE,delayed,2026-12-10,2026-12-13,2700,3,False
+SHP-003,Betim-MG,Salvador-BA,delivered,2026-12-08,2026-12-08,1450,0,False
+SHP-004,Guarulhos-SP,Rio de Janeiro-RJ,delayed,2026-12-11,2026-12-12,430,1,True
+SHP-005,Joinville-SC,Porto Alegre-RS,in_transit,2026-12-16,,470,0,False
+SHP-006,Goiania-GO,Brasilia-DF,delivered,2026-12-09,2026-12-10,210,1,False
+SHP-007,Fortaleza-CE,Belem-PA,delayed,2026-12-14,2026-12-18,1600,4,True
+SHP-008,Osasco-SP,Belo Horizonte-MG,in_transit,2026-12-17,,590,0,False
+SHP-009,Recife-PE,Maceio-AL,delivered,2026-12-07,2026-12-07,260,0,False
+SHP-010,Ribeirao Preto-SP,Florianopolis-SC,delayed,2026-12-12,2026-12-14,800,2,False
